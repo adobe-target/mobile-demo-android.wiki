@@ -28,7 +28,8 @@ First, create a hashmap with the values that you send to pass to Target. Here is
 In the ADBTargetLocationRequest call, you currently have **parameters:nil** as the last argument. Pass in the dictionary that you just created. 
 
 Your call should look like this now
-`        TargetLocationRequest locationRequest = Target.createRequest(mbox, defaultContent, parameters);`
+
+`TargetLocationRequest locationRequest = Target.createRequest(mbox, defaultContent, parameters);`
 
 
 ### Verify the data
