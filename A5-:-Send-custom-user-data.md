@@ -29,7 +29,7 @@ In the ADBTargetLocationRequest call, you currently have **parameters:nil** as t
 
 Your call should look like this now
 
-`TargetLocationRequest locationRequest = Target.createRequest(mbox, defaultContent, parameters);`
+`TargetLocationRequest locationRequest = Target.createRequest(mbox, defaultContent, targetParams);`
 
 
 ### Verify the data
