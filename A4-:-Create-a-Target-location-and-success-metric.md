@@ -11,6 +11,6 @@ https://github.com/adobe-target/mobile-demo-android/blob/master/app/src/main/jav
 
 ## Sample success metric call
 
-https://github.com/adobe-target/mobile-demo-android/blob/master/app/src/main/java/com/dailydeals/Login.java#L81
+https://github.com/adobe-target/mobile-demo-android/blob/master/app/src/main/java/com/dailydeals/Login.java#L124
 
 If you are using the Analytics for Target (A4T) feature available in 4.11+ SDKs, you don't have to create success metric. You can use any metric that is tagged for Analytics to measure your Target activities. 
