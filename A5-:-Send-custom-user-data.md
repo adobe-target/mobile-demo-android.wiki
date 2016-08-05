@@ -25,7 +25,6 @@ First, create a hashmap with the values that you send to pass to Target. Here is
 
 ### Send the data to Target
 
-In the ADBTargetLocationRequest call, you currently have **parameters:nil** as the last argument. Pass in the dictionary that you just created. 
 
 Your call should look like this now
 
@@ -34,7 +33,7 @@ Your call should look like this now
 
 ### Verify the data
 
-1) In application, set Config.setDebugLogging(true);
+1) In your application, set Config.setDebugLogging(true);
 This will print detailed debug logs. 
 
 2) Build the app
